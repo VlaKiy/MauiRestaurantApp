@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp4.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Spacing="25"
+            Padding="30,0"
+            VerticalOptions="Center">
+
+            <Label 
+                Text="Добро пожаловать в La Bella Cucina"
+                HorizontalTextAlignment="Center"
+                FontAttributes="Bold"
+                FontSize="Title"
+                TextColor="{StaticResource TitleLabel}"></Label>
+
+            <Label 
+                Text="Наш ресторан предлагает аутентичную итальянскую кухню, приготовленную по семейным рецептам, передаваемым из поколения в поколение."
+                HorizontalTextAlignment="Center"></Label>
+
+            <FlexLayout
+                Wrap="Wrap"
+                HorizontalOptions="Center">
+                <Border
+                    BackgroundColor="#e8e8e8"
+                    StrokeShape="RoundRectangle 20"
+                    WidthRequest="130">     
+                    <VerticalStackLayout
+                        VerticalOptions="Center"
+                        Padding="10">
+                        <Image
+                            WidthRequest="60"
+                            HeightRequest="60"
+                            Source="img1.png"
+                            Margin="0,0,0,10"></Image>
+
+                        <Label Text="Свежие продукты" FontAttributes="Bold" HorizontalTextAlignment="Center"></Label>
+
+                        <Label Text="Используем только свежие ингредиенты" HorizontalTextAlignment="Center"></Label>
+                    </VerticalStackLayout>
+                </Border>
+                <Border
+                    BackgroundColor="#e8e8e8"
+                    StrokeShape="RoundRectangle 20"
+                    WidthRequest="130">
+                    <VerticalStackLayout
+                        VerticalOptions="Center"
+                        Padding="10">
+                        <Image
+                            WidthRequest="60"
+                            HeightRequest="60"
+                            Source="img1.png"
+                            Margin="0,0,0,10"></Image>
+
+                        <Label Text="Итальянские вина" FontAttributes="Bold" HorizontalTextAlignment="Center"></Label>
+
+                        <Label Text="Богатая винная карта" HorizontalTextAlignment="Center"></Label>
+                    </VerticalStackLayout>
+                </Border>
+                <Border
+                    BackgroundColor="#e8e8e8"
+                    StrokeShape="RoundRectangle 20"
+                    WidthRequest="130">
+                    <VerticalStackLayout
+                        VerticalOptions="Center"
+                        Padding="10">
+                        <Image
+                            WidthRequest="60"
+                            HeightRequest="60"
+                            Source="img1.png"
+                            Margin="0,0,0,10"></Image>
+
+                        <Label Text="Работаем с 12:00" FontAttributes="Bold" HorizontalTextAlignment="Center"></Label>
+
+                        <Label Text="Ежедневно, без выходных" HorizontalTextAlignment="Center"></Label>
+                    </VerticalStackLayout>
+                </Border>
+                <Border
+                    BackgroundColor="#e8e8e8"
+                    StrokeShape="RoundRectangle 20"
+                    WidthRequest="130">
+                    <VerticalStackLayout
+                        VerticalOptions="Center"
+                        Padding="10">
+                        <Image
+                            WidthRequest="60"
+                            HeightRequest="60"
+                            Source="img1.png"
+                            Margin="0,0,0,10"></Image>
+
+                        <Label Text="Живая музыка" FontAttributes="Bold" HorizontalTextAlignment="Center"></Label>
+
+                        <Label Text="По вечерам в пятницу и субботу" HorizontalTextAlignment="Center"></Label>
+                    </VerticalStackLayout>
+                </Border>
+            </FlexLayout>
+            
+            <Button 
+                Text="Далее"
+                Clicked="OnNext"
+                />
+
+            <Button 
+                Text="Контакты"
+                Clicked="OnContacts"
+                />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

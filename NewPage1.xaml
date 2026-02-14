@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp4.NewPage1"
+             Title="Ресторан">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Label 
+                Text="Меню"
+                HorizontalTextAlignment="Center"
+                FontAttributes="Bold"
+                FontSize="Title"
+                TextColor="{StaticResource TitleLabel}"></Label>
+
+            <Grid Margin="15,0" WidthRequest="350" ColumnDefinitions="Auto,*" ColumnSpacing="15">
+                <Image
+                        Grid.Column="0"
+                        Source="img1.png"
+                        WidthRequest="80"
+                        HeightRequest="80"
+                        VerticalOptions="Start"
+                        Margin="0,5,0,0" />
+
+                <VerticalStackLayout
+                        Grid.Column="1"
+                        Spacing="5">
+
+                    <Label 
+                            Text="Брускетта с томатами"
+                            FontAttributes="Bold"
+                            FontSize="16"
+                            LineBreakMode="WordWrap" />
+
+                    <Label 
+                            Text="Хрустящий хлеб с томатами, базиликом и оливковым маслом"
+                            FontSize="14"
+                            TextColor="#666"
+                            LineBreakMode="WordWrap" />
+
+                    <Label 
+                            Text="450 ₽"
+                            FontAttributes="Bold"
+                            FontSize="16"
+                            TextColor="{StaticResource TitleLabel}"></Label>
+                </VerticalStackLayout>
+            </Grid>
+            <BoxView HeightRequest="2" WidthRequest="350" Color="#e8e8e8" Margin="10" />
+
+            <Grid Margin="15,0" WidthRequest="350" ColumnDefinitions="Auto,*" ColumnSpacing="15">
+                <Image
+                    Grid.Column="0"
+                    Source="img1.png"
+                    WidthRequest="80"
+                    HeightRequest="80"
+                    VerticalOptions="Start"
+                    Margin="0,5,0,0" />
+
+                <VerticalStackLayout
+                    Grid.Column="1"
+                    Spacing="5">
+
+                    <Label 
+                        Text="Карпаччо из говядины"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        LineBreakMode="WordWrap" />
+
+                    <Label 
+                        Text="Тонко нарезанная говядина с пармезаном и рукколой"
+                        FontSize="14"
+                        TextColor="#666"
+                        LineBreakMode="WordWrap" />
+
+                    <Label 
+                        Text="690 ₽"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        TextColor="{StaticResource TitleLabel}"></Label>
+                </VerticalStackLayout>
+            </Grid>
+            <BoxView HeightRequest="2" WidthRequest="350" Color="#e8e8e8" Margin="10" />
+
+            <Grid Margin="15,0" WidthRequest="350" ColumnDefinitions="Auto,*" ColumnSpacing="15">
+                <Image
+                    Grid.Column="0"
+                    Source="img1.png"
+                    WidthRequest="80"
+                    HeightRequest="80"
+                    VerticalOptions="Start"
+                    Margin="0,5,0,0" />
+
+                <VerticalStackLayout
+                    Grid.Column="1"
+                    Spacing="5">
+
+                    <Label 
+                        Text="Паста Карбонара"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        LineBreakMode="WordWrap" />
+
+                    <Label 
+                        Text="Спагетти с беконом, яйцом и пармезаном"
+                        FontSize="14"
+                        TextColor="#666"
+                        LineBreakMode="WordWrap" />
+
+                    <Label 
+                        Text="850 ₽"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        TextColor="{StaticResource TitleLabel}"></Label>
+                </VerticalStackLayout>
+            </Grid>
+            <BoxView HeightRequest="2" WidthRequest="350" Color="#e8e8e8" Margin="10" />
+
+            <Grid Margin="15,0" WidthRequest="350" ColumnDefinitions="Auto,*" ColumnSpacing="15">
+                <Image
+                    Grid.Column="0"
+                    Source="img1.png"
+                    WidthRequest="80"
+                    HeightRequest="80"
+                    VerticalOptions="Start"
+                    Margin="0,5,0,0" />
+
+                <VerticalStackLayout
+                    Grid.Column="1"
+                    Spacing="5">
+
+                    <Label 
+                        Text="Стейк из тунца"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        LineBreakMode="WordWrap" />
+
+                    <Label 
+                        Text="Обжаренный тунисский тунец с овощами гриль"
+                        FontSize="14"
+                        TextColor="#666"
+                        LineBreakMode="WordWrap" />
+
+                    <Label 
+                        Text="1200 ₽"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        TextColor="{StaticResource TitleLabel}"></Label>
+                </VerticalStackLayout>
+            </Grid>
+            <BoxView HeightRequest="2" WidthRequest="350" Color="#e8e8e8" Margin="10" />
+
+            <Grid Margin="15,0" WidthRequest="350" ColumnDefinitions="Auto,*" ColumnSpacing="15">
+                <Image
+                    Grid.Column="0"
+                    Source="img1.png"
+                    WidthRequest="80"
+                    HeightRequest="80"
+                    VerticalOptions="Start"
+                    Margin="0,5,0,0" />
+
+                <VerticalStackLayout
+                    Grid.Column="1"
+                    Spacing="5">
+
+                    <Label 
+                        Text="Тирамису"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        LineBreakMode="WordWrap" />
+
+                    <Label 
+                        Text="Классический итальянский десерт"
+                        FontSize="14"
+                        TextColor="#666"
+                        LineBreakMode="WordWrap" />
+
+                    <Label 
+                        Text="550 ₽"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        TextColor="{StaticResource TitleLabel}"></Label>
+                </VerticalStackLayout>
+            </Grid>
+            <BoxView HeightRequest="2" WidthRequest="350" Color="#e8e8e8" Margin="10" />
+
+            <Grid Margin="15,0" WidthRequest="350" ColumnDefinitions="Auto,*" ColumnSpacing="15">
+                <Image
+                    Grid.Column="0"
+                    Source="img1.png"
+                    WidthRequest="80"
+                    HeightRequest="80"
+                    VerticalOptions="Start"
+                    Margin="0,5,0,0" />
+
+                <VerticalStackLayout
+                    Grid.Column="1"
+                    Spacing="5">
+
+                    <Label 
+                        Text="Панна Котта"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        LineBreakMode="WordWrap" />
+
+                    <Label 
+                        Text="Ванильный крем с ягодным соусом"
+                        FontSize="14"
+                        TextColor="#666"
+                        LineBreakMode="WordWrap" />
+
+                    <Label 
+                        Text="480 ₽"
+                        FontAttributes="Bold"
+                        FontSize="16"
+                        TextColor="{StaticResource TitleLabel}"></Label>
+                </VerticalStackLayout>
+            </Grid>
+            <BoxView HeightRequest="2" WidthRequest="350" Color="#e8e8e8" Margin="10" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

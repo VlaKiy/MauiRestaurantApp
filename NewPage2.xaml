@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp4.NewPage2"
+             Title="Ресторан">
+    <VerticalStackLayout>
+        <Label 
+            Text="Контакты"
+            HorizontalTextAlignment="Center"
+            FontAttributes="Bold"
+            FontSize="Title"
+            TextColor="{StaticResource TitleLabel}"></Label>
+
+        <Grid MaximumWidthRequest="300" ColumnDefinitions="Auto,*" ColumnSpacing="15">
+            <Image
+            Grid.Column="0"
+            Source="img1.png"
+            WidthRequest="40"
+            HeightRequest="40"
+            VerticalOptions="Center"
+            Margin="0,5,0,0" />
+
+            <VerticalStackLayout
+                Grid.Column="1"
+                Spacing="5">
+
+                <Label 
+                Text="Адрес ресторана"
+                FontAttributes="Bold"
+                FontSize="16"
+                LineBreakMode="WordWrap" />
+
+                <Label 
+                Text="г. Москва, ул. Тверская, д. 10"
+                FontSize="14"
+                TextColor="#666"
+                LineBreakMode="WordWrap" />
+
+                <Label 
+                Text="Ближайшая станция метро:"
+                FontSize="14"
+                TextColor="#666"
+                LineBreakMode="WordWrap" />
+
+                <Label 
+                Text="Тверская"
+                FontSize="14"
+                TextColor="#666"
+                LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+        </Grid>
+
+        <Grid MaximumWidthRequest="300" ColumnDefinitions="Auto,*" ColumnSpacing="15">
+            <Image
+                Grid.Column="0"
+                Source="img1.png"
+                WidthRequest="40"
+                HeightRequest="40"
+                VerticalOptions="Center"
+                Margin="0,5,0,0" />
+
+            <VerticalStackLayout
+                Grid.Column="1"
+                Spacing="5">
+
+                <Label 
+                    Text="Часы работы"
+                    FontAttributes="Bold"
+                    FontSize="16"
+                    LineBreakMode="WordWrap" />
+
+                <Label 
+                    Text="Пн-Чт: 12:00 - 23:00"
+                    FontSize="14"
+                    TextColor="#666"
+                    LineBreakMode="WordWrap" />
+
+                <Label 
+                    Text="Пт-Сб: 12:00 - 01:00"
+                    FontSize="14"
+                    TextColor="#666"
+                    LineBreakMode="WordWrap" />
+
+                <Label 
+                    Text="Вс: 12:00 - 22:00"
+                    FontSize="14"
+                    TextColor="#666"
+                    LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+        </Grid>
+
+        <Grid MaximumWidthRequest="300" ColumnDefinitions="Auto,*" ColumnSpacing="15">
+            <Image
+                Grid.Column="0"
+                Source="img1.png"
+                WidthRequest="40"
+                HeightRequest="40"
+                VerticalOptions="Center"
+                Margin="0,5,0,0" />
+
+            <VerticalStackLayout
+                Grid.Column="1"
+                Spacing="5">
+
+                <Label 
+                    Text="Телефон для связи"
+                    FontAttributes="Bold"
+                    FontSize="16"
+                    LineBreakMode="WordWrap" />
+
+                <Label 
+                    Text="+7 (495) 123-45-67"
+                    FontSize="14"
+                    TextColor="#666"
+                    LineBreakMode="WordWrap" />
+
+                <Label 
+                    Text="Звоните с 10:00 до 22:00"
+                    FontSize="14"
+                    TextColor="#666"
+                    LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+        </Grid>
+
+        <Grid MaximumWidthRequest="300" ColumnDefinitions="Auto,*" ColumnSpacing="15">
+            <Image
+                Grid.Column="0"
+                Source="img1.png"
+                WidthRequest="40"
+                HeightRequest="40"
+                VerticalOptions="Center"
+                Margin="0,5,0,0" />
+
+            <VerticalStackLayout
+                Grid.Column="1"
+                Spacing="5">
+
+                <Label 
+                    Text="Email"
+                    FontAttributes="Bold"
+                    FontSize="16"
+                    LineBreakMode="WordWrap" />
+
+                <Label 
+                    Text="info@labellacucina.ru"
+                    FontSize="14"
+                    TextColor="#666"
+                    LineBreakMode="WordWrap" />
+
+                <Label 
+                    Text="Для заказов и вопросов"
+                    FontSize="14"
+                    TextColor="#666"
+                    LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>
